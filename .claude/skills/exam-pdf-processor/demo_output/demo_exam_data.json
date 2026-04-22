@@ -1,0 +1,48 @@
+{
+  "exam_info": {
+    "title": "公务员考试真题示例",
+    "source_pdf": "example.pdf",
+    "process_date": "2026年04月22日 14:17:48",
+    "total_modules": 3,
+    "total_questions": 15
+  },
+  "modules": [
+    {
+      "module_id": 1,
+      "name": "常识判断",
+      "questions": [
+        {
+          "question_id": 1,
+          "number": "一",
+          "content": "我国宪法规定，中华人民共和国的一切权力属于（）。",
+          "options": [
+            {
+              "option": "A",
+              "text": "全国人民代表大会"
+            },
+            {
+              "option": "B",
+              "text": "国务院"
+            },
+            {
+              "option": "C",
+              "text": "人民"
+            },
+            {
+              "option": "D",
+              "text": "中国共产党"
+            }
+          ],
+          "question_type": "单选题",
+          "knowledge_points": [
+            "宪法",
+            "政治理论"
+          ],
+          "user_answer": "C",
+          "correct_answer": "C",
+          "explanation": "根据《中华人民共和国宪法》第二条规定，中华人民共和国的一切权力属于人民。"
+        }
+      ]
+    }
+  ]
+}

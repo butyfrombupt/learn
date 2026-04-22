@@ -1,0 +1,160 @@
+{
+  "exam_info": {
+    "title": "公务员考试真题",
+    "source_pdf": "请填写PDF文件名",
+    "process_date": "自动生成",
+    "total_modules": 0,
+    "total_questions": 0,
+    "description": "公务员/事业编考试真题试卷",
+    "exam_type": "公务员考试",
+    "year": "2024",
+    "duration_minutes": 120,
+    "total_score": 100
+  },
+  "modules": [
+    {
+      "module_id": 1,
+      "name": "常识判断",
+      "title_pattern": "第一部分 常识判断",
+      "description": "考察政治、经济、法律、历史、文化、地理、环境、科技等方面的基本知识",
+      "weight": 0.2,
+      "time_recommendation_minutes": 20,
+      "questions": [
+        {
+          "question_id": 1,
+          "number": "一",
+          "content": "请在此填写题目内容...",
+          "content_type": "text",
+          "images": [],
+          "options": [
+            {
+              "option": "A",
+              "text": "选项A内容"
+            },
+            {
+              "option": "B",
+              "text": "选项B内容"
+            },
+            {
+              "option": "C",
+              "text": "选项C内容"
+            },
+            {
+              "option": "D",
+              "text": "选项D内容"
+            }
+          ],
+          "question_type": "单选题",
+          "sub_type": "常识判断",
+          "knowledge_points": [
+            "政治理论",
+            "法律常识"
+          ],
+          "difficulty": "中等",
+          "score": 1,
+          "time_recommendation_seconds": 60,
+          "user_answer": null,
+          "correct_answer": null,
+          "ai_suggested_answer": "A",
+          "explanation": "请在此填写题目解析...",
+          "notes": "请在此填写你的解题思路或笔记...",
+          "tags": [
+            "重点题目",
+            "易错题"
+          ],
+          "related_questions": [],
+          "source": "真题试卷",
+          "page_number": 1
+        }
+      ],
+      "stats": {
+        "question_count": 0,
+        "answered": 0,
+        "correct": 0,
+        "accuracy": 0,
+        "total_score": 0,
+        "average_time_seconds": 0,
+        "difficulty_distribution": {
+          "easy": 0,
+          "medium": 0,
+          "hard": 0
+        }
+      }
+    }
+  ],
+  "user_progress": {
+    "current_mode": "edit",
+    "total_answered": 0,
+    "total_correct": 0,
+    "total_score": 0,
+    "accuracy": 0,
+    "start_time": null,
+    "end_time": null,
+    "time_spent_seconds": 0,
+    "current_question_id": 1,
+    "bookmarks": [],
+    "review_notes": ""
+  },
+  "analysis": {
+    "overall_stats": {
+      "total_questions": 0,
+      "total_answered": 0,
+      "total_correct": 0,
+      "accuracy": 0,
+      "total_score": 0,
+      "time_spent_seconds": 0,
+      "average_time_per_question": 0
+    },
+    "module_performance": [],
+    "knowledge_point_analysis": [],
+    "question_type_analysis": [],
+    "difficulty_analysis": [],
+    "time_analysis": {
+      "fast_questions": [],
+      "slow_questions": []
+    },
+    "weak_areas": [],
+    "strength_areas": [],
+    "recommendations": []
+  },
+  "settings": {
+    "auto_save": true,
+    "show_hints": false,
+    "show_explanations": true,
+    "language": "zh-CN",
+    "theme": "light",
+    "font_size": 14
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "created_by": "exam-pdf-processor",
+    "last_modified": "自动生成",
+    "checksum": "",
+    "compatibility": {
+      "min_skill_version": "1.0.0",
+      "max_skill_version": "2.0.0"
+    }
+  }
+}
+
+<!-- 使用说明 -->
+<!--
+1. 这个JSON文件是公务员考试真题的数据模板
+2. 使用pdf_parser.py解析PDF后会生成类似结构的文件
+3. 用户需要填写的内容：
+   - user_answer: 你的答案（A/B/C/D）
+   - notes: 解题思路或笔记
+   - correct_answer: 正确答案（如果有）
+   - explanation: 题目解析（如果需要）
+
+4. 填写示例：
+   {
+     "user_answer": "B",
+     "notes": "我认为选项B更符合题意，因为...",
+     "correct_answer": "B",
+     "explanation": "本题考查的是宪法知识，根据《中华人民共和国宪法》第X条规定..."
+   }
+
+5. 填写完成后，使用answer_checker.py进行批改
+6. 使用report_generator.py生成分析报告
+-->

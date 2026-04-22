@@ -1,0 +1,16 @@
+{
+  "exam_info": {
+    "title": "公务员考试真题示例",
+    "source_pdf": "example.pdf",
+    "process_date": "2026年04月22日 14:17:48",
+    "total_modules": 3,
+    "total_questions": 15
+  },
+  "user_answers": [
+    {
+      "question_id": 1,
+      "user_answer": "C",
+      "notes": "宪法规定一切权力属于人民"
+    }
+  ]
+}
